@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<title>VDC</title>
+</head>
+<body>
+	<div class="container">
+	  <h1>Visualizador de Cores</h1>
+		<p>Cole ou digite HEX, RGB, HSL, OKLCH ou nomes CSS.</p>
+
+		<div class="input-group">
+      <input
+        type="text"
+        id="colorInput"
+        placeholder="Ex: #38bdf8, oklch(0.7 0.15 200)..."
+        value="#38bdf8"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button
+        type="button"
+        class="paste-btn"
+        id="pasteBtn"
+        title="Colar da área de transferência">
+        Colar
+      </button>
+		</div>
+
+		<div class="preview-wrapper">
+		  <div class="color-display" id="colorDisplay"></div>
+		</div>
+
+		<div class="status">
+      <span class="status-badge" id="statusBadge">HEX detectado</span>
+      <span class="computed-rgb" id="computedRgb">rgb(56, 189, 248)</span>
+    </div>
+	</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
