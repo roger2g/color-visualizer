@@ -16,7 +16,7 @@ function detectFormat(str) {
   if (s.startsWith('lch')) return 'LCH';
   if (s.startsWith('lab')) return 'LAB';
   if (s.startsWith('color(')) return 'COLOR()';
-  return 'CSS Nomeado';
+  return 'Named CSS';
 }
 
 function normalizeHex(raw) {
@@ -33,7 +33,7 @@ function updateColor(rawValue) {
 
   if (!value) {
     display.style.backgroundColor = 'transparent';
-    badge.textContent = 'Aguardando cor';
+    badge.textContent = 'Awaiting color';
     badge.classList.remove('error');
     computedText.textContent = '';
     return;
@@ -50,7 +50,7 @@ function updateColor(rawValue) {
     const computed = getComputedStyle(display).backgroundColor;
     computedText.textContent = computed;
   } else {
-    badge.textContent = 'Formato inválido';
+    badge.textContent = 'Invalid format';
     badge.classList.add('error');
     computedText.textContent = '';
   }
@@ -68,7 +68,7 @@ pasteBtn.addEventListener('click', async () => {
     input.focus();
   } catch {
     input.focus();
-    alert('Use Ctrl+V (ou Cmd+V) dentro do campo de texto para colar.');
+    alert('Use Ctrl+V (or Cmd+V) inside the text field to paste.');
   }
 });
 
