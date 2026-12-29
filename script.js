@@ -68,7 +68,7 @@ pasteBtn.addEventListener('click', async () => {
     input.focus();
   } catch {
     input.focus();
-    alert('Use Ctrl+V (or Cmd+V) inside the text field to paste.');
+    alert('Use Ctrl+V (or Cmd+V) inside the text field to paste!');
   }
 });
 
