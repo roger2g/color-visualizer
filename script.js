@@ -47,8 +47,8 @@ function updateColor(rawValue) {
     badge.classList.remove('error');
 
     // Lê a cor real renderizada pelo navegador
-    const computed = getComputedStyle(display).backgroundColor;
-    computedText.textContent = computed;
+    // const computed = getComputedStyle(display).backgroundColor;
+    // computedText.textContent = computed;
   } else {
     badge.textContent = 'Invalid format';
     badge.classList.add('error');
