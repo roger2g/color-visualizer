@@ -43,7 +43,7 @@ function updateColor(rawValue) {
   if (CSS.supports('color', value)) {
     display.style.backgroundColor = value;
     const format = detectFormat(value);
-    badge.textContent = `${format} válido`;
+    badge.textContent = `Valid ${format}`;
     badge.classList.remove('error');
 
     // Lê a cor real renderizada pelo navegador
